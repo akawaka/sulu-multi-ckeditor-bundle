@@ -152,6 +152,13 @@ This release introduces a **fundamental architecture change** from JavaScript-ba
 ### Fixed
 - Capped the `sulu/sulu` requirement to `^2.6.24 || ~3.0.7`. Sulu 3.1 replaces the `plugins` and `configs` properties of the CKEditor plugin and config registries with `getPlugins()` and `getConfigs()` (sulu/sulu#9091), and the configurable editor component reads both, so the bundle must not be installed on Sulu 3.1.
 
+## [2.2.0] - 2026-12-17
+
+### Changed
+- Upgraded to CKEditor 49, aligning the bundle with Sulu 2.6.30 / 3.0.13 (sulu/sulu#9415). CKEditor 48 is not an LTS version and no longer receives security fixes.
+- Declared the extra CKEditor packages at `^49.3.1` in the test apps. If your `assets/admin/package.json` declares additional `@ckeditor/ckeditor5-*` packages (e.g. `block-quote`, `code-block`, `font`, `horizontal-line`), raise them to `^49.3.1` as well: all CKEditor packages must have the same version.
+- Bumped `sulu/sulu` requirement to `^2.6.30 || ~3.0.13`.
+
 ## [Unreleased]
 
 ### Planned Features
