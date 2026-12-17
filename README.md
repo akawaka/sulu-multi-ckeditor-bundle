@@ -32,7 +32,7 @@ The Sulu Multi CKEditor Bundle addresses Sulu's limitation of having a single gl
 ## Requirements
 
 - **PHP**: ^8.1
-- **Sulu CMS**: ^2.6.24 || ~3.0.7
+- **Sulu CMS**: ^2.6.30 || ~3.0.13
 - **Symfony**: ^6.4 || ^7.0
 - **Node.js**: ^18 (for asset compilation)
 
