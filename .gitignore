@@ -52,3 +52,6 @@ yarn-error.log*
 
 # Docker
 .docker/
+
+# PHPUnit
+/.phpunit.cache/

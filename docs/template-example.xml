@@ -56,19 +56,6 @@
             </meta>
             <params>
                 <param name="config" value="rich"/>
-                <param name="strip_p_tags" value="false"/>
-            </params>
-        </property>
-
-        <!-- Example with stripped paragraph tags -->
-        <property name="content_stripped" type="multi_text_editor">
-            <meta>
-                <title lang="en">Content (Stripped P Tags)</title>
-                <title lang="de">Inhalt (Ohne P-Tags)</title>
-            </meta>
-            <params>
-                <param name="config" value="minimal"/>
-                <param name="strip_p_tags" value="true"/>
             </params>
         </property>
     </properties>

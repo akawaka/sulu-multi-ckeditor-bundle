@@ -81,20 +81,6 @@ The bundle comes with these predefined configs:
 </property>
 ```
 
-### With Stripped Paragraph Tags
-
-```xml
-<property name="summary" type="multi_text_editor">
-    <meta>
-        <title lang="en">Summary</title>
-    </meta>
-    <params>
-        <param name="config" value="minimal"/>
-        <param name="strip_p_tags" value="true"/>
-    </params>
-</property>
-```
-
 ## Technical Implementation
 
 ### PHP to JavaScript Flow
