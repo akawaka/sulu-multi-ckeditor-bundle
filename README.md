@@ -36,7 +36,7 @@ The Sulu Multi CKEditor Bundle addresses Sulu's limitation of having a single gl
 - **Symfony**: ^6.4 || ^7.0
 - **Node.js**: ^18 (for asset compilation)
 
-> **Sulu 3.1 is not supported.** It changes the CKEditor plugin and config registries this bundle builds on, and ships configurable text editor configs in core ([sulu/sulu#9091](https://github.com/sulu/sulu/pull/9091)).
+> **Sulu 3.1 is not supported.** It changes the CKEditor plugin and config registries this bundle builds on, and ships configurable text editor configs in core ([sulu/sulu#9091](https://github.com/sulu/sulu/pull/9091)). To move to Sulu 3.1 without losing content, follow [UPGRADE-SULU-3.1.md](UPGRADE-SULU-3.1.md): it starts with the `akawaka:multi-text-editor:audit` command, to run on Sulu 3.0.
 
 ## Installation
 
@@ -248,16 +248,6 @@ Use the `configurable_text_editor` type in your Sulu templates:
     </params>
 </property>
 
-<!-- With stripped paragraph tags -->
-<property name="summary" type="configurable_text_editor">
-    <meta>
-        <title lang="en">Summary</title>
-    </meta>
-    <params>
-        <param name="config" value="minimal"/>
-        <param name="strip_p_tags" value="true"/>
-    </params>
-</property>
 ```
 
 ### Example Rendering

@@ -1,0 +1,9 @@
+services:
+    # Sulu 3.0 only: checks the stored content before moving to the Sulu 3.1 text editor configs.
+    # Loaded conditionally when Sulu\Content\Domain\Model\TemplateInterface exists.
+    Akawaka\SuluMultiCKEditorBundle\Command\AuditContentCommand:
+        arguments:
+            - '@doctrine.orm.entity_manager'
+            - '@sulu_admin.form_metadata_provider'
+        tags:
+            - { name: console.command }

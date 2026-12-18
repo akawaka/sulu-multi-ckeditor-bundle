@@ -161,6 +161,14 @@ This release introduces a **fundamental architecture change** from JavaScript-ba
 
 ## [Unreleased]
 
+### Added
+- `akawaka:multi-text-editor:audit` command (Sulu 3.0 only): lists the markup stored in text editor fields (pages, snippets, articles, all locales, stages and versions, blocks included) and, with `--target`, checks it against a planned Sulu 3.1 `sulu_admin.text_editor` configuration before the upgrade.
+- `UPGRADE-SULU-3.1.md`: how to replace the bundle with the Sulu 3.1 core text editor configs without losing content.
+- PHPUnit configuration and the first unit tests of the bundle.
+
+### Removed
+- The `strip_p_tags` param from the documentation: the bundle never read it, so it had no effect.
+
 ### Planned Features
 - Migration tools for 0.1.1 → 0.2.0 upgrades
 - Visual configuration builder interface
